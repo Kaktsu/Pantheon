@@ -1,0 +1,8 @@
+name: Pantheon
+main: kaktsu.Pantheon
+version: 1.0
+api-version: 1.21
+commands:
+  relic:
+    description: Use your relic ability
+    usage: /relic use
